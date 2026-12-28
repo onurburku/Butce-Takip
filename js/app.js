@@ -74,7 +74,7 @@ const saveData = () => {
     localStorage.setItem("transactions", JSON.stringify(transactions));
 }
 
-// Sayıyı para biçiminde yazan fonksiyon (Örn: ₺5.000,00)
+// Sayıyı para biçiminde yazan fonksiyon 
 const formatMoney = (value) => value.toLocaleString("tr-TR", { style: "currency", currency: "TRY" });
 
 // Arayüzü Güncelleme Fonksiyonu
