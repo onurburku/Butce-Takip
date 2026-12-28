@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bütçe Takip Uygulaması</title>
+    <!-- Latest compiled and minified Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <div class="container app py-4">
+        <!-- Başlık -->
+        <div class="d-flex justify-content-between align-items-center mb-4">
+            <div>
+                <p class="eyebrow">KİŞİSEL FİNANS</p>
+                <h1 class="app-title">Bütçe Takip</h1>
+            </div>
+            <button id="themeBtn" class="theme-btn" title="Temayı değiştir">◐</button>
+        </div>
+
+        <!-- Özet Kartları -->
+        <div class="row g-3 mb-3">
+            <div class="col-md-5">
+                <div class="panel balance-card h-100">
+                    <p>Toplam Bakiye</p>
+                    <strong id="balanceDisplay" class="amount"></strong>
+                    <p id="monthDisplay"></p>
+                </div>
+            </div>
+            <div class="col">
+                <div class="panel h-100">
+                    <p class="muted">Gelir</p>
+                    <strong id="totalIncomeDisplay" class="amount income"></strong>
+                    <p class="muted">Bu ay</p>
+                </div>
+            </div>
+            <div class="col">
+                <div class="panel h-100">
+                    <p class="muted">Gider</p>
+                    <strong id="totalExpenseDisplay" class="amount expense"></strong>
+                    <p class="muted">Bu ay</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Uyarı Alanı -->
+        <div id="warningBox" class="alert-box mb-3 d-none"></div>
+
+        <div class="row g-3">
+            <!-- Gelir ve Gider Formu -->
+            <div class="col-lg-4">
+                <div class="panel h-100">
+                    <h2 class="panel-title mb-4">Yeni İşlem</h2>
+                    <div class="d-flex gap-2 mb-3">
+                        <input type="radio" class="btn-check" name="type" id="expenseType" value="expense" checked>
+                        <label class="btn btn-type w-50" for="expenseType">Gider</label>
+                        <input type="radio" class="btn-check" name="type" id="incomeType" value="income">
+                        <label class="btn btn-type w-50" for="incomeType">Gelir</label>
+                    </div>
+                    <label for="descInput" class="form-label">Açıklama</label>
+                    <input type="text" id="descInput" placeholder="Örn. Market alışverişi" class="form-control mb-3">
+                    <div class="row g-2 mb-3">
+                        <div class="col-6">
+                            <label for="amountInput" class="form-label">Tutar (₺)</label>
+                            <input type="number" id="amountInput" placeholder="0,00" step="0.01" class="form-control">
+                        </div>
+                        <div class="col-6">
+                            <label for="categoryInput" class="form-label">Kategori</label>
+                            <select id="categoryInput" class="form-select"></select>
+                        </div>
+                    </div>
+                    <label for="dateInput" class="form-label">Tarih</label>
+                    <input type="date" id="dateInput" class="form-control mb-4">
+                    <button class="btn btn-add w-100" id="addBtn">İşlem Ekle</button>
+                </div>
+            </div>
+
+            <!-- İşlem Listesi -->
+            <div class="col-lg-8">
+                <div class="panel h-100 d-flex flex-column">
+                    <div class="d-flex justify-content-between align-items-start flex-wrap gap-2 mb-3">
+                        <div>
+                            <p class="eyebrow">SON HAREKETLER</p>
+                            <h2 class="panel-title">İşlemler</h2>
+                        </div>
+                        <div class="d-flex gap-2">
+                            <select id="filterInput" class="form-select filter" aria-label="Filtre">
+                                <option value="all">Tümü</option>
+                                <option value="income">Gelir</option>
+                                <option value="expense">Gider</option>
+                            </select>
+                            <button id="clearBtn" class="btn-delete">Tümünü sil</button>
+                        </div>
+                    </div>
+                    <ul id="transactionList" class="list-unstyled mb-0"></ul>
+                    <div id="emptyBox" class="empty-box">
+                        <div class="empty-icon">₺</div>
+                        <strong>Henüz işlem yok</strong>
+                        <p class="muted">Yeni işlem ekleyerek başlayın.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Latest compiled JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom Javascript -->
+    <script src="js/app.js"></script>
+</body>
+
+</html>

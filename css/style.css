@@ -1,0 +1,201 @@
+:root {
+    --page: #f4f7fb;
+    --card: #fff;
+    --text: #151e33;
+    --muted: #667085;
+    --line: #e4e7ec;
+    --active: #eff6ff;
+}
+
+/* Koyu tema */
+[data-bs-theme="dark"] {
+    --page: #0f1524;
+    --card: #1a2235;
+    --text: #eef2f8;
+    --muted: #9aa4b8;
+    --line: #2d3750;
+    --active: #1e2f55;
+}
+
+body {
+    background-color: var(--page);
+    color: var(--text);
+    font-family: "Segoe UI", system-ui, sans-serif;
+}
+
+.app {
+    max-width: 1500px;
+}
+
+p {
+    margin-bottom: 0.25rem;
+}
+
+.muted {
+    color: var(--muted);
+}
+
+.eyebrow {
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    color: var(--muted);
+}
+
+.app-title {
+    font-size: 2.2rem;
+    font-weight: 700;
+    margin: 0;
+}
+
+.theme-btn {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    border: 1px solid var(--line);
+    background-color: var(--card);
+    color: var(--text);
+    font-size: 1.2rem;
+}
+
+.panel {
+    background-color: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    padding: 1.75rem;
+    box-shadow: 0 8px 24px rgba(16, 24, 40, 0.06);
+}
+
+.balance-card {
+    background: linear-gradient(120deg, #2563eb, #4338ca);
+    color: #fff;
+    border: none;
+}
+
+.amount {
+    display: block;
+    font-size: 2rem;
+    overflow-wrap: anywhere;
+}
+
+.income {
+    color: #16a34a;
+}
+
+.expense {
+    color: #dc2626;
+}
+
+.panel-title {
+    font-size: 1.4rem;
+    font-weight: 700;
+    margin: 0;
+}
+
+.form-label {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--muted);
+}
+
+.form-control,
+.form-select {
+    background-color: var(--card);
+    color: var(--text);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding-top: 0.7rem;
+    padding-bottom: 0.7rem;
+}
+
+.filter {
+    width: 150px;
+}
+
+.btn-type {
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    color: var(--muted);
+    font-weight: 600;
+    padding: 0.65rem;
+}
+
+.btn-check:checked+.btn-type {
+    background-color: var(--active);
+    border-color: #93c5fd;
+    color: #3b82f6;
+}
+
+.btn-add {
+    background-color: #2563eb;
+    color: #fff;
+    border-radius: 10px;
+    font-weight: 600;
+    padding: 0.7rem;
+}
+
+.btn-add:hover {
+    background-color: #1d4ed8;
+    color: #fff;
+}
+
+.btn-delete {
+    border: none;
+    background: none;
+    color: #dc2626;
+    font-weight: 600;
+}
+
+.transaction {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.85rem 0;
+    border-bottom: 1px solid var(--line);
+}
+
+.transaction-info {
+    flex: 1;
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+.empty-box {
+    margin: auto;
+    text-align: center;
+    padding: 3rem 0;
+}
+
+.empty-icon {
+    width: 68px;
+    height: 68px;
+    line-height: 68px;
+    margin: 0 auto 1rem;
+    border-radius: 50%;
+    background-color: var(--page);
+    color: var(--muted);
+    font-size: 1.5rem;
+}
+
+.alert-box {
+    border-radius: 12px;
+    padding: 0.9rem 1.25rem;
+}
+
+/* Bakiye sıfır */
+.alert-warning {
+    background-color: #fffbeb;
+    color: #744210;
+}
+
+/* Giderler geliri aştı */
+.alert-danger {
+    background-color: #fff1f1;
+    color: #912018;
+}
+
+/* Bakiye artıda */
+.alert-success {
+    background-color: #ecfdf3;
+    color: #05603a;
+}
