@@ -25,7 +25,7 @@ const totalExpenseDisplay = document.querySelector("#totalExpenseDisplay");
 const warningBox = document.querySelector("#warningBox");
 const typeInputs = document.querySelectorAll("input[name='type']");
 
-// Seçili türü döndüren fonksiyon ("income" veya "expense")
+// Seçili türü döndüren fonksiyon income veya expense
 const getType = () => document.querySelector("input[name='type']:checked").value;
 
 // Seçili türe göre kategori listesini dolduran fonksiyon
@@ -38,7 +38,7 @@ const fillCategories = () => {
 // İşlem Ekleme Fonksiyonu
 const addTransaction = () => {
     const desc = descInput.value.trim();
-    const amount = Number(amountInput.value); //Gelen string'i sayıya çeviriyoruz
+    const amount = Number(amountInput.value); //Gelen string i sayıya çeviriyoruz
     const date = dateInput.value;
     if (!desc || !amount || amount <= 0 || !date) {
         alert("Lütfen açıklama, geçerli bir tutar ve tarih giriniz!");
@@ -69,7 +69,7 @@ const clearAll = () => {
     updateScreen();
 }
 
-// Verileri localStorage'a Kaydetme Fonksiyonu
+// Verileri localStorage a Kaydetme Fonksiyonu
 const saveData = () => {
     localStorage.setItem("transactions", JSON.stringify(transactions));
 }
@@ -108,7 +108,7 @@ const updateScreen = () => {
     checkBalance(balance);
 }
 
-// İşlemleri Listeleme Fonksiyonu (filtreye göre, yeniden eskiye)
+// İşlemleri Listeleme Fonksiyonu filtreye göre yeniden eskiye
 const listTransactions = () => {
     const filtered = transactions
         .filter((item) => filterInput.value === "all" || item.type === filterInput.value)
