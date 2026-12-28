@@ -181,7 +181,7 @@ const toggleTheme = () => {
     setTheme(isDark ? "light" : "dark");
 }
 
-// Event Listener'lar
+// Event Listenerlar
 addBtn.addEventListener("click", addTransaction);
 clearBtn.addEventListener("click", clearAll);
 themeBtn.addEventListener("click", toggleTheme);
