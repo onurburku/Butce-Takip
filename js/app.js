@@ -5,7 +5,7 @@ const categories = {
     expense: ["Market", "Fatura", "Kira", "Ulaşım", "Yemek", "Eğlence", "Diğer"],
     income: ["Maaş", "Burs", "Ek Gelir", "Diğer"]
 };
-const today = new Date().toLocaleDateString("sv-SE"); // Yıl-Ay-Gün (Örn: 2026-12-23)
+const today = new Date().toLocaleDateString("sv-SE"); // Tarih 
 
 // DOM Elementleri
 const descInput = document.querySelector("#descInput");
