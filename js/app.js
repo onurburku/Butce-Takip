@@ -130,7 +130,7 @@ const listTransactions = () => {
             <span class="${isIncome ? "income" : "expense"}">${isIncome ? "+" : "-"}${formatMoney(item.amount)}</span>
             <button class="btn-delete" title="Sil">✖</button>
         `;
-        // Kullanıcının yazdığı metin HTML olarak çalışmasın diye textContent kullanıyoruz
+        // İşlem açıklamasını ekrana yazdırıyoruz.
         row.querySelector("strong").textContent = item.desc;
         row.querySelector(".btn-delete").addEventListener("click", () => deleteTransaction(item));
         transactionList.appendChild(row);
